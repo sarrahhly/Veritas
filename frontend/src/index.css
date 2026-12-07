@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+/* ── Veritas Auditor Working Paper Design Tokens ──────────────────────────── */
+:root {
+  --paper: #F1ECE0;
+  --paper-card: #FAF7F0;
+  --paper-subtle: #EAE4D5;
+  --ledger-rule: #D6CFBD;
+  --ledger-rule-dark: #B8B09F;
+  --ink: #1C1B19;
+  --ink-muted: #5C5750;
+  --ink-faint: #645E54;
+
+  /* Muted Signal Palette (Auditor Inks) */
+  --verdigris: #2F6F62;
+  /* Lower risk / safe */
+  --verdigris-bg: #E8F2EF;
+  --ochre: #7A530D;
+  /* Gray zone */
+  --ochre-bg: #F7F2E6;
+  --oxblood: #A3321F;
+  /* Elevated risk / distress */
+  --oxblood-bg: #F9ECE9;
+  --incompat: #5C5750;
+  --incompat-bg: #EAE4D5;
+
+  /* Font stacks */
+  --font-serif: 'Newsreader', Georgia, Cambria, serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', "SFMono-Regular", Consolas, monospace;
+
+  /* Backwards compatibility aliases */
+  --sheet: #FAF7F0;
+  --well: #EAE4D5;
+  --bone: #1C1B19;
+  --muted: #5C5750;
+  --amber: #7A530D;
+  --amber2: #66450B;
+  --green: #2F6F62;
+  --red: #A3321F;
+  --violet: #5C5750;
+}
+
+@theme {
+  --color-paper: #F1ECE0;
+  --color-paper-card: #FAF7F0;
+  --color-paper-subtle: #EAE4D5;
+  --color-ledger-rule: #D6CFBD;
+  --color-ink: #1C1B19;
+  --color-ink-muted: #5C5750;
+  --color-ink-faint: #645E54;
+  --color-verdigris: #2F6F62;
+  --color-ochre: #7A530D;
+  --color-oxblood: #A3321F;
+
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+
+/* ── Typography & Tabular Numerals ────────────────────────────────────────── */
+.font-serif {
+  font-family: var(--font-serif);
+  font-feature-settings: 'liga' 1;
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono,
+.tabular-nums,
+table td,
+table th {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1, 'zero' 1;
+}
+
+/* ── Auditor Rectangular Stamp Chips (1px border, 2px radius, no pill) ──── */
+.stamp-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 2px;
+  border-width: 1px;
+  border-style: solid;
+  line-height: 1.2;
+}
+
+.zone-distress,
+.zone-elevated,
+.stamp-oxblood {
+  color: var(--oxblood);
+  background: var(--oxblood-bg);
+  border-color: var(--oxblood);
+}
+
+.zone-gray,
+.stamp-ochre {
+  color: var(--ochre);
+  background: var(--ochre-bg);
+  border-color: var(--ochre);
+}
+
+.zone-safe,
+.zone-lower,
+.stamp-verdigris {
+  color: var(--verdigris);
+  background: var(--verdigris-bg);
+  border-color: var(--verdigris);
+}
+
+.stamp-neutral,
+.stamp-incompat {
+  color: var(--ink-muted);
+  background: var(--paper-subtle);
+  border-color: var(--ledger-rule-dark);
+}
+
+/* Data-quality badges */
+.dq-high {
+  color: var(--verdigris);
+  background: var(--verdigris-bg);
+  border: 1px solid var(--verdigris);
+  border-radius: 2px;
+}
+
+.dq-partial {
+  color: var(--ochre);
+  background: var(--ochre-bg);
+  border: 1px solid var(--ochre);
+  border-radius: 2px;
+}
+
+.dq-nc {
+  color: var(--ink-muted);
+  background: var(--paper-subtle);
+  border: 1px solid var(--ledger-rule-dark);
+  border-radius: 2px;
+}
+
+.dq-incompat {
+  color: var(--ink-muted);
+  background: var(--paper-subtle);
+  border: 1px solid var(--ledger-rule-dark);
+  border-radius: 2px;
+}
+
+/* ── Ledger Rules and Worksheet Tables ────────────────────────────────────── */
+.ledger-card {
+  background: var(--paper-card);
+  border: 1px solid var(--ledger-rule);
+  border-radius: 2px;
+}
+
+.ledger-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.ledger-table th {
+  background: var(--paper-subtle);
+  color: var(--ink);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.6875rem;
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--ledger-rule-dark);
+  border-bottom: 2px solid var(--ledger-rule-dark);
+  text-align: left;
+}
+
+.ledger-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--ledger-rule);
+  color: var(--ink);
+}
+
+.ledger-table tr:hover td {
+  background: #EFE9DC;
+}
+
+/* ── Disclaimer Strip ─────────────────────────────────────────────────────── */
+.disclaimer-strip {
+  background: var(--paper-subtle);
+  border-bottom: 1px solid var(--ledger-rule);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0.35rem 1rem;
+}
+
+/* ── Focus states (AA contrast) ───────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* ── Scrollbars ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper-subtle);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ledger-rule-dark);
+  border-radius: 2px;
+}

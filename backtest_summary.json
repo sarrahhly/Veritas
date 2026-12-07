@@ -1,0 +1,182 @@
+{
+  "headline_elevated_only": {
+    "contingency_table": {
+      "Beneish": {
+        "TP": 3,
+        "FP": 0,
+        "FN": 2,
+        "TN": 1
+      },
+      "Altman": {
+        "TP": 4,
+        "FP": 1,
+        "FN": 1,
+        "TN": 0
+      }
+    },
+    "cases": {
+      "Bhushan Steel": {
+        "role": "case",
+        "event": "Insolvency proceedings admitted by the National Company Law Tribunal (NCLT)",
+        "event_date": "2017-07-26",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2013,
+        "beneish_lead_years": 4.32,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2012,
+        "altman_lead_years": 5.32
+      },
+      "Kingfisher Airlines": {
+        "role": "case",
+        "event": "Operations halted; Scheduled Air Operator Permit suspended by the Directorate General of Civil Aviation (DGCA)",
+        "event_date": "2012-10-20",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2007,
+        "beneish_lead_years": 5.31,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2006,
+        "altman_lead_years": 6.31
+      },
+      "Amtek Auto": {
+        "role": "case",
+        "event": "Insolvency proceedings admitted by the National Company Law Tribunal (NCLT)",
+        "event_date": "2017-07-24",
+        "beneish_outcome": "FN",
+        "beneish_first_flagged_year": null,
+        "beneish_lead_years": null,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2014,
+        "altman_lead_years": 3.32
+      },
+      "Cox & Kings": {
+        "role": "case",
+        "event": "Commercial paper payment default followed by insolvency proceedings",
+        "event_date": "2019-06-27",
+        "beneish_outcome": "FN",
+        "beneish_first_flagged_year": null,
+        "beneish_lead_years": null,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2016,
+        "altman_lead_years": 3.24
+      },
+      "JSW Steel": {
+        "role": "control",
+        "event": "Continuous solvent steel manufacturing operations (primary control benchmark)",
+        "event_date": null,
+        "beneish_outcome": "TN",
+        "beneish_first_flagged_year": null,
+        "beneish_lead_years": null,
+        "altman_outcome": "FP",
+        "altman_first_flagged_year": 2017,
+        "altman_lead_years": null
+      },
+      "Satyam Computer Services": {
+        "role": "case",
+        "event": "Documented model failure: Chairman disclosed accounting misstatements and overstated cash balances",
+        "event_date": "2009-01-07",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2007,
+        "beneish_lead_years": 1.77,
+        "altman_outcome": "FN",
+        "altman_first_flagged_year": null,
+        "altman_lead_years": null
+      }
+    }
+  },
+  "inclusive_elevated_and_gray": {
+    "contingency_table": {
+      "Beneish": {
+        "TP": 4,
+        "FP": 1,
+        "FN": 1,
+        "TN": 0
+      },
+      "Altman": {
+        "TP": 4,
+        "FP": 1,
+        "FN": 1,
+        "TN": 0
+      }
+    },
+    "cases": {
+      "Bhushan Steel": {
+        "role": "case",
+        "event": "Insolvency proceedings admitted by the National Company Law Tribunal (NCLT)",
+        "event_date": "2017-07-26",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2013,
+        "beneish_lead_years": 4.32,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2012,
+        "altman_lead_years": 5.32
+      },
+      "Kingfisher Airlines": {
+        "role": "case",
+        "event": "Operations halted; Scheduled Air Operator Permit suspended by the Directorate General of Civil Aviation (DGCA)",
+        "event_date": "2012-10-20",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2007,
+        "beneish_lead_years": 5.31,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2006,
+        "altman_lead_years": 6.31
+      },
+      "Amtek Auto": {
+        "role": "case",
+        "event": "Insolvency proceedings admitted by the National Company Law Tribunal (NCLT)",
+        "event_date": "2017-07-24",
+        "beneish_outcome": "FN",
+        "beneish_first_flagged_year": null,
+        "beneish_lead_years": null,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2014,
+        "altman_lead_years": 3.32
+      },
+      "Cox & Kings": {
+        "role": "case",
+        "event": "Commercial paper payment default followed by insolvency proceedings",
+        "event_date": "2019-06-27",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2018,
+        "beneish_lead_years": 1.24,
+        "altman_outcome": "TP",
+        "altman_first_flagged_year": 2016,
+        "altman_lead_years": 3.24
+      },
+      "JSW Steel": {
+        "role": "control",
+        "event": "Continuous solvent steel manufacturing operations (primary control benchmark)",
+        "event_date": null,
+        "beneish_outcome": "FP",
+        "beneish_first_flagged_year": 2022,
+        "beneish_lead_years": null,
+        "altman_outcome": "FP",
+        "altman_first_flagged_year": 2017,
+        "altman_lead_years": null
+      },
+      "Satyam Computer Services": {
+        "role": "case",
+        "event": "Documented model failure: Chairman disclosed accounting misstatements and overstated cash balances",
+        "event_date": "2009-01-07",
+        "beneish_outcome": "TP",
+        "beneish_first_flagged_year": 2007,
+        "beneish_lead_years": 1.77,
+        "altman_outcome": "FN",
+        "altman_first_flagged_year": null,
+        "altman_lead_years": null
+      }
+    }
+  },
+  "Beneish": {
+    "TP": 3,
+    "FP": 0,
+    "FN": 2,
+    "TN": 1
+  },
+  "Altman": {
+    "TP": 4,
+    "FP": 1,
+    "FN": 1,
+    "TN": 0
+  }
+}

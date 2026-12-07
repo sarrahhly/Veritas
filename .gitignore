@@ -1,0 +1,45 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+.venv_*/
+venv_*/
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# Frontend builds & Playwright artifacts
+dist/
+build/
+.vite/
+playwright-report/
+test-results/
+
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# SQLite transient WAL/SHM journal files (keep veritas.db committed)
+*.db-wal
+*.db-shm
+
+# Logs, backups, OS & IDE files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gemini/
+
+# Generated thesis report & poster binaries (sample PDF & SRS live in docs/)
+reports/

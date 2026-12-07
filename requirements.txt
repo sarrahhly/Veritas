@@ -1,0 +1,13 @@
+openpyxl
+pandas
+pytest
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+yfinance
+aiofiles
+python-multipart
+httpx
+httpx2
+reportlab

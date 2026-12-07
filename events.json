@@ -1,0 +1,38 @@
+{
+  "Bhushan Steel": {
+    "role": "case",
+    "event": "Insolvency proceedings admitted by the National Company Law Tribunal (NCLT)",
+    "event_date": "2017-07-26",
+    "verified": false
+  },
+  "Kingfisher Airlines": {
+    "role": "case",
+    "event": "Operations halted; Scheduled Air Operator Permit suspended by the Directorate General of Civil Aviation (DGCA)",
+    "event_date": "2012-10-20",
+    "verified": false
+  },
+  "Amtek Auto": {
+    "role": "case",
+    "event": "Insolvency proceedings admitted by the National Company Law Tribunal (NCLT)",
+    "event_date": "2017-07-24",
+    "verified": false
+  },
+  "Cox & Kings": {
+    "role": "case",
+    "event": "Commercial paper payment default followed by insolvency proceedings",
+    "event_date": "2019-06-27",
+    "verified": false
+  },
+  "JSW Steel": {
+    "role": "control",
+    "event": "Continuous solvent steel manufacturing operations (primary control benchmark)",
+    "event_date": null,
+    "verified": false
+  },
+  "Satyam Computer Services": {
+    "role": "case",
+    "event": "Documented model failure: Chairman disclosed accounting misstatements and overstated cash balances",
+    "event_date": "2009-01-07",
+    "verified": false
+  }
+}

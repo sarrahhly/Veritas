@@ -1,0 +1,1957 @@
+{
+  "Amtek Auto": {
+    "2014": {
+      "beneish": {
+        "m_score": null,
+        "status": "not_computable",
+        "data_quality": "not_computable",
+        "model_version": "veritas-0.1.0",
+        "label": "insufficient data",
+        "zone": "insuf",
+        "components": null,
+        "missing_fields": [
+          "previous_year"
+        ],
+        "warnings": [
+          "Missing required line items or prior-year comparison: previous_year"
+        ]
+      },
+      "altman": {
+        "z_score": 0.7965534036537112,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.04798848276413661,
+          "X2": 0.18182302913967313,
+          "X3": 0.03703644458663254,
+          "X4": 0.2690359477124183,
+          "X5": 0.20077314777786665
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Amtek Auto 2014",
+      "model_version": "veritas-0.1.0"
+    },
+    "2015": {
+      "beneish": {
+        "m_score": -2.3919507513720153,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.2237136583223542,
+          "GMI": 1.1107788098508111,
+          "AQI": 1.2320411736162098,
+          "SGI": 0.9162373187443564,
+          "DEPI": 0.9738253319713994,
+          "SGAI": 1.2066344146043955,
+          "LVGI": 1.037898899249807,
+          "TATA": -0.03084904998948328
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: debt crisis",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.4023684403219234,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.03972983710766786,
+          "X2": 0.13788590525602373,
+          "X3": 0.014723410222253383,
+          "X4": 0.07860054347826087,
+          "X5": 0.16125639767229896
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: debt crisis"
+        ]
+      },
+      "data_quality": null,
+      "flags": "debt crisis",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Amtek Auto 2015",
+      "model_version": "veritas-0.1.0"
+    },
+    "2016": {
+      "beneish": {
+        "m_score": -2.62138985527539,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.1476091476091477,
+          "GMI": 1.0500721203379353,
+          "AQI": 1.1027498098871893,
+          "SGI": 0.9043478260869565,
+          "DEPI": 0.9293456671017536,
+          "SGAI": 1.1414392059553349,
+          "LVGI": 1.0351837067391705,
+          "TATA": -0.04613371892859602
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: bond default",
+          "Prior statement flagged: debt crisis"
+        ]
+      },
+      "altman": {
+        "z_score": 0.19926913724458067,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.0941036057747481,
+          "X2": 0.09364456379535908,
+          "X3": 0.003672335835112121,
+          "X4": 0.042918781725888325,
+          "X5": 0.1432210975693727
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: bond default"
+        ]
+      },
+      "data_quality": null,
+      "flags": "bond default",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Amtek Auto 2016",
+      "model_version": "veritas-0.1.0"
+    },
+    "2017": {
+      "beneish": {
+        "m_score": -2.741528236212792,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.9978070175438596,
+          "GMI": 1.0951158216783217,
+          "AQI": 1.069827959938828,
+          "SGI": 0.9134615384615384,
+          "DEPI": 0.9568953130837092,
+          "SGAI": 1.0263157894736843,
+          "LVGI": 1.037033412849957,
+          "TATA": -0.05111279195030828
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: pre-nclt",
+          "Prior statement flagged: bond default"
+        ]
+      },
+      "altman": {
+        "z_score": 0.032594350947764084,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.15127552774530703,
+          "X2": 0.044465836943317516,
+          "X3": 0.001375232070411882,
+          "X4": 0.0278125,
+          "X5": 0.1306470466891288
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: pre-nclt"
+        ]
+      },
+      "data_quality": null,
+      "flags": "pre-nclt",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Amtek Auto 2017",
+      "model_version": "veritas-0.1.0"
+    }
+  },
+  "Bhushan Steel": {
+    "2012": {
+      "beneish": {
+        "m_score": null,
+        "status": "not_computable",
+        "data_quality": "not_computable",
+        "model_version": "veritas-0.1.0",
+        "label": "insufficient data",
+        "zone": "insuf",
+        "components": null,
+        "missing_fields": [
+          "previous_year"
+        ],
+        "warnings": [
+          "Missing required line items or prior-year comparison: previous_year"
+        ]
+      },
+      "altman": {
+        "z_score": 1.2180281738454033,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.12252810891176598,
+          "X2": 0.23209815627837355,
+          "X3": 0.07119491118835208,
+          "X4": 0.35957011555871166,
+          "X5": 0.2953717481047723
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Bhushan Steel 2012",
+      "model_version": "veritas-0.1.0"
+    },
+    "2013": {
+      "beneish": {
+        "m_score": -1.550531817200559,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "DSRI": 1.780045216465987,
+          "GMI": 1.003227483864894,
+          "AQI": 1.0685557914154828,
+          "SGI": 1.0786152630664871,
+          "DEPI": 0.8659322349939352,
+          "SGAI": 0.8966598306831948,
+          "LVGI": 1.0310252222302898,
+          "TATA": 0.025665665592096258
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 1.0845235670730844,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.14630242435211122,
+          "X2": 0.20856419448101376,
+          "X3": 0.05734742493548444,
+          "X4": 0.3015930057506684,
+          "X5": 0.2467684798396321
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Bhushan Steel 2013",
+      "model_version": "veritas-0.1.0"
+    },
+    "2014": {
+      "beneish": {
+        "m_score": -2.57653344950037,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.167927859003447,
+          "GMI": 1.050572678184663,
+          "AQI": 1.0928605400931513,
+          "SGI": 0.9005572272476399,
+          "DEPI": 1.03721863025384,
+          "SGAI": 1.0696840302471067,
+          "LVGI": 1.0409268643992367,
+          "TATA": -0.043909716474825916
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.8257989139417125,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.10832242550885246,
+          "X2": 0.17633618404190168,
+          "X3": 0.03433724449766289,
+          "X4": 0.2438582938744761,
+          "X5": 0.18931346250545392
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Bhushan Steel 2014",
+      "model_version": "veritas-0.1.0"
+    },
+    "2015": {
+      "beneish": {
+        "m_score": -2.9651445739471094,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.8844898133712653,
+          "GMI": 1.1748126428152543,
+          "AQI": 0.1797166985668687,
+          "SGI": 1.1002435966733604,
+          "DEPI": 1.6866960457675804,
+          "SGAI": 0.9591328614475327,
+          "LVGI": 1.037374918817832,
+          "TATA": -0.0647524485466222
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.6656187874205228,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.13674053129807437,
+          "X2": 0.14561576920302266,
+          "X3": 0.02333838572498547,
+          "X4": 0.03267508778451143,
+          "X5": 0.20104634741544294
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Bhushan Steel 2015",
+      "model_version": "veritas-0.1.0"
+    },
+    "2016": {
+      "beneish": {
+        "m_score": -3.4533904299524085,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.44391856535216,
+          "GMI": 0.9315880115241364,
+          "AQI": 0.831037838525142,
+          "SGI": 1.110200577318503,
+          "DEPI": 0.7691914437545803,
+          "SGAI": 1.2659385477809797,
+          "LVGI": 1.1299418490349167,
+          "TATA": -0.07286530948331547
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.21844324945346094,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.04873074802131456,
+          "X2": 0.034805864525304986,
+          "X3": 0.00678847670229054,
+          "X4": 0.014115320471784765,
+          "X5": 0.1973207713429818
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Bhushan Steel 2016",
+      "model_version": "veritas-0.1.0"
+    },
+    "2017": {
+      "beneish": {
+        "m_score": -2.8870482858560966,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.1132507713827142,
+          "GMI": 0.8205658846827564,
+          "AQI": 0.4327156020029433,
+          "SGI": 1.1593831595726858,
+          "DEPI": 1.0315409345192714,
+          "SGAI": 0.8449989623703216,
+          "LVGI": 1.0624083973302074,
+          "TATA": -0.0725292806590633
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.17798444427246563,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.07609193314044004,
+          "X2": -0.025379145239077014,
+          "X3": 0.01958337907117285,
+          "X4": 0.021071710526422417,
+          "X5": 0.22755739012497764
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Bhushan Steel 2017",
+      "model_version": "veritas-0.1.0"
+    },
+    "2018": {
+      "beneish": {
+        "m_score": -5.754574025007658,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.6439018803135719,
+          "GMI": 1.2091737639456925,
+          "AQI": 1.3807701894722497,
+          "SGI": 1.2415498282087885,
+          "DEPI": 0.5677464085131864,
+          "SGAI": 1.472217858404294,
+          "LVGI": 1.6141107086585242,
+          "TATA": -0.6614567790490785
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: insolvency year, extreme values",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": -2.5914437027798987,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.19943487950027644,
+          "X2": -0.6549981514867292,
+          "X3": -0.5668056209862602,
+          "X4": 0.013903927656492173,
+          "X5": 0.4269917573626171
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: insolvency year, extreme values"
+        ]
+      },
+      "data_quality": null,
+      "flags": "insolvency year, extreme values",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Bhushan Steel 2018",
+      "model_version": "veritas-0.1.0"
+    },
+    "2019": {
+      "beneish": {
+        "m_score": -2.479582383780449,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.46540032591844765,
+          "GMI": 0.9293874612145064,
+          "AQI": 2.3442203971545728,
+          "SGI": 1.2280103641074593,
+          "DEPI": 1.178795693680489,
+          "SGAI": 0.8550502733499834,
+          "LVGI": 0.3248221507986941,
+          "TATA": -0.10326855371379938
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: post-acquisition, structural break",
+          "Prior statement flagged: insolvency year, extreme values"
+        ]
+      },
+      "altman": {
+        "z_score": 1.8188720037433135,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.08716791614007069,
+          "X2": 0.4572648266395123,
+          "X3": 0.13802931894373793,
+          "X4": 0.15141815374096623,
+          "X5": 0.5277521023209967
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: post-acquisition, structural break"
+        ]
+      },
+      "data_quality": null,
+      "flags": "post-acquisition, structural break",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Bhushan Steel 2019",
+      "model_version": "veritas-0.1.0"
+    },
+    "2020": {
+      "beneish": {
+        "m_score": -2.8091231076596266,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.1568049732354082,
+          "GMI": 1.3335784545969986,
+          "AQI": 0.2533372652806872,
+          "SGI": 0.8711223649696529,
+          "DEPI": 1.0058305131886922,
+          "SGAI": 0.6572065421281477,
+          "LVGI": 0.9748971687192903,
+          "TATA": -0.06427487099576737
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: post-acquisition, structural break",
+          "Prior statement flagged: post-acquisition, structural break"
+        ]
+      },
+      "altman": {
+        "z_score": 1.4155198088882437,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.12281476053702038,
+          "X2": 0.4706402649855666,
+          "X3": 0.026441874150406514,
+          "X4": 0.08848462993883068,
+          "X5": 0.46889676260438595
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: post-acquisition, structural break"
+        ]
+      },
+      "data_quality": null,
+      "flags": "post-acquisition, structural break",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Bhushan Steel 2020",
+      "model_version": "veritas-0.1.0"
+    },
+    "2021": {
+      "beneish": {
+        "m_score": -3.259347334967017,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.5112955420328187,
+          "GMI": 0.7021475478402126,
+          "AQI": 1.7387486993470969,
+          "SGI": 1.1769034141173704,
+          "DEPI": 0.946530504565165,
+          "SGAI": 0.8099448999183001,
+          "LVGI": 0.8290441304861984,
+          "TATA": -0.15199156088818636
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: post-acquisition, structural break",
+          "Prior statement flagged: post-acquisition, structural break"
+        ]
+      },
+      "altman": {
+        "z_score": 1.9991226184218551,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.055095590558689775,
+          "X2": 0.5599176130631676,
+          "X3": 0.10905763341207288,
+          "X4": 0.3537661726915255,
+          "X5": 0.5769733575882372
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: post-acquisition, structural break"
+        ]
+      },
+      "data_quality": null,
+      "flags": "post-acquisition, structural break",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Bhushan Steel 2021",
+      "model_version": "veritas-0.1.0"
+    }
+  },
+  "Cox & Kings": {
+    "2016": {
+      "beneish": {
+        "m_score": null,
+        "status": "not_computable",
+        "data_quality": "not_computable",
+        "model_version": "veritas-0.1.0",
+        "label": "insufficient data",
+        "zone": "insuf",
+        "components": null,
+        "missing_fields": [
+          "previous_year"
+        ],
+        "warnings": [
+          "Missing required line items or prior-year comparison: previous_year"
+        ]
+      },
+      "altman": {
+        "z_score": 1.6592254273504272,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.10683760683760683,
+          "X2": 0.38060897435897434,
+          "X3": 0.08146367521367522,
+          "X4": 0.676923076923077,
+          "X5": 0.3231837606837607
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Cox & Kings 2016",
+      "model_version": "veritas-0.1.0"
+    },
+    "2017": {
+      "beneish": {
+        "m_score": -2.254440877697526,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.1778575754953706,
+          "GMI": 1.014365744078984,
+          "AQI": 1.0465028473420743,
+          "SGI": 1.0495867768595042,
+          "DEPI": 0.9617948717948718,
+          "SGAI": 1.0208098987626546,
+          "LVGI": 1.0632210429164746,
+          "TATA": 0.00426857406552838
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 1.4303438591864988,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.06345177664974619,
+          "X2": 0.3437932625749885,
+          "X3": 0.06714351638209506,
+          "X4": 0.5971428571428572,
+          "X5": 0.2930318412551915
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Cox & Kings 2017",
+      "model_version": "veritas-0.1.0"
+    },
+    "2018": {
+      "beneish": {
+        "m_score": -2.204584797784129,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "DSRI": 1.200497512437811,
+          "GMI": 1.0480839895013123,
+          "AQI": 1.0429690906981521,
+          "SGI": 1.0551181102362204,
+          "DEPI": 0.9530791788856305,
+          "SGAI": 1.0651030561478323,
+          "LVGI": 1.0755550242007943,
+          "TATA": 0.008622438628525056
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: negative cfo",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 1.032623356775704,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.025360113613308987,
+          "X2": 0.29620612700344895,
+          "X3": 0.048691418137553254,
+          "X4": 0.3597080291970803,
+          "X5": 0.27186041793467236
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: negative cfo"
+        ]
+      },
+      "data_quality": null,
+      "flags": "negative cfo",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Cox & Kings 2018",
+      "model_version": "veritas-0.1.0"
+    },
+    "2019": {
+      "beneish": {
+        "m_score": -2.315812246176934,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.1927244582043344,
+          "GMI": 1.0356381358513553,
+          "AQI": 1.0733823246104939,
+          "SGI": 1.0149253731343284,
+          "DEPI": 0.9305210918114144,
+          "SGAI": 1.0437437686939182,
+          "LVGI": 1.0989772320961235,
+          "TATA": -0.005773887129819333
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: cp default distress",
+          "Prior statement flagged: negative cfo"
+        ]
+      },
+      "altman": {
+        "z_score": 0.5513312394096189,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -0.14434717824548332,
+          "X2": 0.22816166883963493,
+          "X3": 0.029614453343266903,
+          "X4": 0.09014634146341464,
+          "X5": 0.25330601601788044
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: cp default distress"
+        ]
+      },
+      "data_quality": null,
+      "flags": "cp default distress",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Cox & Kings 2019",
+      "model_version": "veritas-0.1.0"
+    }
+  },
+  "JSW Steel": {
+    "2017": {
+      "beneish": {
+        "m_score": null,
+        "status": "not_computable",
+        "data_quality": "not_computable",
+        "model_version": "veritas-0.1.0",
+        "label": "insufficient data",
+        "zone": "insuf",
+        "components": null,
+        "missing_fields": [
+          "previous_year"
+        ],
+        "warnings": [
+          "Missing required line items or prior-year comparison: previous_year"
+        ]
+      },
+      "altman": {
+        "z_score": 1.7592697783642555,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.017294471905005396,
+          "X2": 0.2539173910573263,
+          "X3": 0.10108516561559003,
+          "X4": 0.6960388016769179,
+          "X5": 0.6318277370603943
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2017",
+      "model_version": "veritas-0.1.0"
+    },
+    "2018": {
+      "beneish": {
+        "m_score": -2.4233754572760438,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.876398730444703,
+          "GMI": 1.0889648660361029,
+          "AQI": 1.2391609234252687,
+          "SGI": 1.2936659233148695,
+          "DEPI": 0.9976257258143884,
+          "SGAI": 0.6629108209957504,
+          "LVGI": 0.9365960790861748,
+          "TATA": -0.06703272806349897
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.2920410627343,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.02309448733282592,
+          "X2": 0.3011416766336849,
+          "X3": 0.1234315537675329,
+          "X4": 1.0887828737572687,
+          "X5": 0.7821354789605306
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2018",
+      "model_version": "veritas-0.1.0"
+    },
+    "2019": {
+      "beneish": {
+        "m_score": -2.351368995018096,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.2918090003442415,
+          "GMI": 0.8954711622740421,
+          "AQI": 1.4883807101474853,
+          "SGI": 1.1782770077711204,
+          "DEPI": 0.9127561745800329,
+          "SGAI": 1.8444603299754077,
+          "LVGI": 1.0019050448040883,
+          "TATA": -0.06092493706281523
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.184139107529263,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.05021037135116772,
+          "X2": 0.3004782354939589,
+          "X3": 0.13140587297577463,
+          "X4": 0.8854284392890178,
+          "X5": 0.7383206878228525
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2019",
+      "model_version": "veritas-0.1.0"
+    },
+    "2020": {
+      "beneish": {
+        "m_score": -2.7475272692227617,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.7272761652752375,
+          "GMI": 1.1646100830729862,
+          "AQI": 1.7975780073727239,
+          "SGI": 0.8651320834857298,
+          "DEPI": 0.9466670252585861,
+          "SGAI": 0.8640395147941251,
+          "LVGI": 1.0365282076603828,
+          "TATA": -0.06641632529206494
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 1.4148727892287072,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.05679714762554999,
+          "X2": 0.2753603398573813,
+          "X3": 0.05521165225307237,
+          "X4": 0.3712579157958854,
+          "X5": 0.5562585343650432
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2020",
+      "model_version": "veritas-0.1.0"
+    },
+    "2021": {
+      "beneish": {
+        "m_score": -2.796439749315282,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.914549843435608,
+          "GMI": 0.7843738778073556,
+          "AQI": 1.2591700555319585,
+          "SGI": 1.0888225186154978,
+          "DEPI": 0.9521265582036715,
+          "SGAI": 0.8245400535243845,
+          "LVGI": 0.9553064151556863,
+          "TATA": -0.07420343428715098
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.061279715737904,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.050467848576068716,
+          "X2": 0.30787630042877623,
+          "X3": 0.10853271542439336,
+          "X4": 1.1150210628932675,
+          "X5": 0.5425208782098762
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2021",
+      "model_version": "veritas-0.1.0"
+    },
+    "2022": {
+      "beneish": {
+        "m_score": -2.116015810836203,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "DSRI": 0.9067027284410543,
+          "GMI": 0.9984523748697728,
+          "AQI": 0.4091073643310383,
+          "SGI": 1.833327070729844,
+          "DEPI": 1.1862143495462598,
+          "SGAI": 0.7520277714212041,
+          "LVGI": 0.9527931994304896,
+          "TATA": -0.028526350612006004
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: acquisition-sized jump",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.7365899255276895,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.09063796218540855,
+          "X2": 0.34097259332773494,
+          "X3": 0.1766699748072372,
+          "X4": 1.3708406198718146,
+          "X5": 0.7449474514593989
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: acquisition-sized jump"
+        ]
+      },
+      "data_quality": null,
+      "flags": "acquisition-sized jump",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for JSW Steel 2022",
+      "model_version": "veritas-0.1.0"
+    },
+    "2023": {
+      "beneish": {
+        "m_score": -2.5818488457578845,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.8437631914419728,
+          "GMI": 1.804965202519837,
+          "AQI": 1.152279796703247,
+          "SGI": 1.1338311550785334,
+          "DEPI": 0.8487572209633246,
+          "SGAI": 1.6119226453736555,
+          "LVGI": 1.0463456671899156,
+          "TATA": -0.09109476154061717
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: acquisition-sized jump"
+        ]
+      },
+      "altman": {
+        "z_score": 2.195120248953647,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.07183467196101435,
+          "X2": 0.31060278618213255,
+          "X3": 0.05964215656006726,
+          "X4": 1.1483218635221342,
+          "X5": 0.7882625071839422
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2023",
+      "model_version": "veritas-0.1.0"
+    },
+    "2024": {
+      "beneish": {
+        "m_score": -2.4569403834446053,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.0033426512244439,
+          "GMI": 0.7930169586127476,
+          "AQI": 1.2646318310402105,
+          "SGI": 1.0545071101470234,
+          "DEPI": 0.985734327088306,
+          "SGAI": 0.8327990640657686,
+          "LVGI": 0.9581760439723275,
+          "TATA": -0.014330972628105556
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.450808345734841,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.07139158746456749,
+          "X2": 0.33946765658320827,
+          "X3": 0.09427463163345005,
+          "X4": 1.351439535642253,
+          "X5": 0.7679137157851319
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2024",
+      "model_version": "veritas-0.1.0"
+    },
+    "2025": {
+      "beneish": {
+        "m_score": -2.6995099554739412,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.155689004765558,
+          "GMI": 1.1014725767864988,
+          "AQI": 0.9298993639496203,
+          "SGI": 0.9646754968401083,
+          "DEPI": 0.9734959721372436,
+          "SGAI": 1.057489520081594,
+          "LVGI": 1.0154516971205074,
+          "TATA": -0.07234502692923538
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.4052538896155387,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.07302293663831645,
+          "X2": 0.32935182682110253,
+          "X3": 0.0561001476429121,
+          "X4": 1.6154530938371785,
+          "X5": 0.7021314645760984
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for JSW Steel 2025",
+      "model_version": "veritas-0.1.0"
+    },
+    "2026": {
+      "beneish": {
+        "m_score": -2.402284588274996,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.217992977068648,
+          "GMI": 0.8215617454903548,
+          "AQI": 0.800811220030813,
+          "SGI": 1.0985997251575605,
+          "DEPI": 0.9185251154789423,
+          "SGAI": 0.9841076109154647,
+          "LVGI": 0.939621206418383,
+          "TATA": -0.010517025269044493
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: large one-off other income",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 2.8672855573428886,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "X1": 0.1843112386801059,
+          "X2": 0.3699055841102433,
+          "X3": 0.14222459559886969,
+          "X4": 1.6185099201084874,
+          "X5": 0.6877971356310586
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: large one-off other income"
+        ]
+      },
+      "data_quality": null,
+      "flags": "large one-off other income",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for JSW Steel 2026",
+      "model_version": "veritas-0.1.0"
+    }
+  },
+  "Kingfisher Airlines": {
+    "2006": {
+      "beneish": {
+        "m_score": null,
+        "status": "not_computable",
+        "data_quality": "not_computable",
+        "model_version": "veritas-0.1.0",
+        "label": "insufficient data",
+        "zone": "insuf",
+        "components": null,
+        "missing_fields": [
+          "previous_year"
+        ],
+        "warnings": [
+          "Missing required line items or prior-year comparison: previous_year"
+        ]
+      },
+      "altman": {
+        "z_score": 1.1514300477381356,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.14302702805552117,
+          "X2": 0.11261214121944954,
+          "X3": -0.2900117016924643,
+          "X4": 1.0093719236741834,
+          "X5": 1.173556077744903
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on accounting proxy or share count fallback",
+          "Statement flagged: share count fallback"
+        ]
+      },
+      "data_quality": null,
+      "flags": "share count fallback",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Kingfisher Airlines 2006",
+      "model_version": "veritas-0.1.0"
+    },
+    "2007": {
+      "beneish": {
+        "m_score": -0.7770237069583036,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "DSRI": 2.087573609573128,
+          "GMI": 1.4212335828389653,
+          "AQI": 0.7352230589459027,
+          "SGI": 1.3116427251207887,
+          "DEPI": 1.003532486955288,
+          "SGAI": 1.2424389792401664,
+          "LVGI": 0.9956427421499203,
+          "TATA": 0.0745565845236227
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: share count fallback"
+        ]
+      },
+      "altman": {
+        "z_score": 1.6528576152800127,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.3505448797004282,
+          "X2": 0.1335347669125726,
+          "X3": -0.1983205148328363,
+          "X4": 1.3211778471138844,
+          "X5": 0.9070060766419266
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Kingfisher Airlines 2007",
+      "model_version": "veritas-0.1.0"
+    },
+    "2008": {
+      "beneish": {
+        "m_score": -1.8704503344467573,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "medium",
+        "zone": "gray",
+        "components": {
+          "DSRI": 0.8668274622760703,
+          "GMI": 1.1082024017765466,
+          "AQI": 0.9585646404174231,
+          "SGI": 0.8891216880203214,
+          "DEPI": 0.8843460619093605,
+          "SGAI": 1.0840375847562942,
+          "LVGI": 1.1322973203814624,
+          "TATA": 0.1841412188291772
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: 9-month period; period change/merger, ratios unreliable",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.6809340088078485,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.2767757923278659,
+          "X2": 0.029437258301106814,
+          "X3": -0.3359947993065742,
+          "X4": 1.0284174850091248,
+          "X5": 0.7993232430990799
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: 9-month period; period change/merger, ratios unreliable"
+        ]
+      },
+      "data_quality": null,
+      "flags": "9-month period; period change/merger, ratios unreliable",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Kingfisher Airlines 2008",
+      "model_version": "veritas-0.1.0"
+    },
+    "2009": {
+      "beneish": {
+        "m_score": 0.3493796695300371,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "DSRI": 2.8131955551388037,
+          "GMI": 0.2742227636211013,
+          "AQI": 1.1973355150357066,
+          "SGI": 3.5890976581235794,
+          "DEPI": 0.7894028546825964,
+          "SGAI": 1.18099307341446,
+          "LVGI": 1.4678356013083136,
+          "TATA": -0.13601555835513046
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: period change/merger, ratios unreliable",
+          "Prior statement flagged: 9-month period; period change/merger, ratios unreliable"
+        ]
+      },
+      "altman": {
+        "z_score": -0.29047452145013364,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.047129839388512555,
+          "X2": -0.3514273124269114,
+          "X3": -0.19443141951630127,
+          "X4": 0.09560954294356853,
+          "X5": 0.7292258673189802
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: period change/merger, ratios unreliable"
+        ]
+      },
+      "data_quality": null,
+      "flags": "period change/merger, ratios unreliable",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Kingfisher Airlines 2009",
+      "model_version": "veritas-0.1.0"
+    },
+    "2010": {
+      "beneish": {
+        "m_score": -2.728965183689444,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.2343382703719141,
+          "GMI": 0.6510809516749366,
+          "AQI": 0.5596688316529548,
+          "SGI": 0.9526944321782447,
+          "DEPI": 0.8222949448603738,
+          "SGAI": 0.9947609034650932,
+          "LVGI": 1.1580854306741895,
+          "TATA": 0.0023492447447644696
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: period change/merger, ratios unreliable"
+        ]
+      },
+      "altman": {
+        "z_score": -0.39928476611893615,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.1994241918308859,
+          "X2": -0.5565330563845031,
+          "X3": -0.1729159819632692,
+          "X4": 0.1075163057048583,
+          "X5": 0.6466654396781785
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Kingfisher Airlines 2010",
+      "model_version": "veritas-0.1.0"
+    },
+    "2011": {
+      "beneish": {
+        "m_score": -3.1732746012548927,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.0697811940375819,
+          "GMI": 0.9027850960779277,
+          "AQI": 4.696115506430279e-05,
+          "SGI": 1.2769613274269718,
+          "DEPI": 0.7130132799039867,
+          "SGAI": 0.7312299511644295,
+          "LVGI": 0.9360806160510803,
+          "TATA": -0.1246717078457133
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": 0.46386185555852144,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.30308706628807375,
+          "X2": -0.48459130729598665,
+          "X3": -0.025167551597416033,
+          "X4": 0.1684310214963266,
+          "X5": 0.7605795136008912
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Kingfisher Airlines 2011",
+      "model_version": "veritas-0.1.0"
+    },
+    "2012": {
+      "beneish": {
+        "m_score": -2.329564984086852,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.48911583221182675,
+          "GMI": 4.335766189130843,
+          "AQI": 0.5433596431499755,
+          "SGI": 0.8706076391100017,
+          "DEPI": 0.6941622315494348,
+          "SGAI": 1.123332358235242,
+          "LVGI": 1.1359537197496088,
+          "TATA": -0.15817354822721322
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: nan",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": -0.811913529547393,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": 0.24053515857159458,
+          "X2": -0.6813008112251274,
+          "X3": -0.23792318472203638,
+          "X4": 0.06459081100423991,
+          "X5": 0.5996574388620478
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: nan"
+        ]
+      },
+      "data_quality": null,
+      "flags": "",
+      "reliability": "reliable",
+      "reliability_reason": "no relevant flags",
+      "notes": "screening signal for Kingfisher Airlines 2012",
+      "model_version": "veritas-0.1.0"
+    },
+    "2013": {
+      "beneish": {
+        "m_score": -9.246943000224487,
+        "status": "computed",
+        "data_quality": "partial",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 1.180511934548252,
+          "GMI": -0.040495894372619266,
+          "AQI": 3.2139461283693245,
+          "SGI": 0.09053871191895549,
+          "DEPI": 0.7626007299013415,
+          "SGAI": 5.6847892581326045,
+          "LVGI": 3.5527371713558598,
+          "TATA": -1.025645905360019
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Calculation relies on proxy line items (e.g., COGS proxy)",
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: collapse year",
+          "Prior statement flagged: nan"
+        ]
+      },
+      "altman": {
+        "z_score": -11.96678711943167,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "X1": -1.4888722074791454,
+          "X2": -5.033194830642575,
+          "X3": -1.0096846156286012,
+          "X4": 0.03966546518450487,
+          "X5": 0.17449224490659
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: collapse year"
+        ]
+      },
+      "data_quality": null,
+      "flags": "collapse year",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Kingfisher Airlines 2013",
+      "model_version": "veritas-0.1.0"
+    }
+  },
+  "Satyam Computer Services": {
+    "2006": {
+      "beneish": {
+        "m_score": null,
+        "status": "not_computable",
+        "data_quality": "not_computable",
+        "model_version": "veritas-0.1.0",
+        "label": "insufficient data",
+        "zone": "insuf",
+        "components": null,
+        "missing_fields": [
+          "previous_year"
+        ],
+        "warnings": [
+          "Missing required line items or prior-year comparison: previous_year"
+        ]
+      },
+      "altman": {
+        "z_score": 11.792416553390725,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "X1": 0.5550521069324875,
+          "X2": 0.7816039873130947,
+          "X3": 0.25441776166742186,
+          "X4": 13.511111111111111,
+          "X5": 1.08586316266425
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: falsified financials"
+        ]
+      },
+      "data_quality": null,
+      "flags": "falsified financials",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Satyam Computer Services 2006",
+      "model_version": "veritas-0.1.0"
+    },
+    "2007": {
+      "beneish": {
+        "m_score": -1.6066227671158053,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "high",
+        "zone": "elevated",
+        "components": {
+          "DSRI": 1.0256810978624753,
+          "GMI": 0.9604891626169404,
+          "AQI": 2.2675332797284273,
+          "SGI": 1.3546839140413103,
+          "DEPI": 1.013780804150454,
+          "SGAI": 0.9878579646859514,
+          "LVGI": 0.9360232329113741,
+          "TATA": 0.00375234521575985
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: falsified financials",
+          "Prior statement flagged: falsified financials"
+        ]
+      },
+      "altman": {
+        "z_score": 11.090212632895557,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "X1": 0.5863039399624765,
+          "X2": 0.797373358348968,
+          "X3": 0.257661038148843,
+          "X4": 12.341463414634147,
+          "X5": 1.0151657285803628
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: falsified financials"
+        ]
+      },
+      "data_quality": null,
+      "flags": "falsified financials",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Satyam Computer Services 2007",
+      "model_version": "veritas-0.1.0"
+    },
+    "2008": {
+      "beneish": {
+        "m_score": -5.596590699942002,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "DSRI": 0.9927282383614262,
+          "GMI": 1.0234710792830095,
+          "AQI": -7.410743689971489,
+          "SGI": 1.304943785615278,
+          "DEPI": 1.0353120824584845,
+          "SGAI": 0.968421994622868,
+          "LVGI": 1.0607316992271716,
+          "TATA": 0.0029929780131230576
+        },
+        "missing_fields": [],
+        "warnings": [
+          "TATA uses cash-flow variant: (net_profit - cfo) / total_assets (balance-sheet tax payable & current debt maturities not in schema).",
+          "Current statement flagged: falsified cash",
+          "Prior statement flagged: falsified financials"
+        ]
+      },
+      "altman": {
+        "z_score": 9.214965085175002,
+        "status": "computed",
+        "data_quality": "high_quality",
+        "model_version": "veritas-0.1.0",
+        "label": "low",
+        "zone": "lower",
+        "components": {
+          "X1": 0.6388856912628065,
+          "X2": 0.7885345919189594,
+          "X3": 0.24381259353056292,
+          "X4": 9.274011299435028,
+          "X5": 0.9753654886612179
+        },
+        "missing_fields": [],
+        "warnings": [
+          "Statement flagged: falsified cash"
+        ]
+      },
+      "data_quality": null,
+      "flags": "falsified cash",
+      "reliability": "flagged",
+      "reliability_reason": "current row has flags",
+      "notes": "screening signal for Satyam Computer Services 2008",
+      "model_version": "veritas-0.1.0"
+    }
+  }
+}
